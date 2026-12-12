@@ -117,7 +117,7 @@ ex2_error_4 = (
 #   git push -u origin main
 # Then paste your repo link here.
 
-repo_link = ""          # e.g. "https://github.com/ali-raza/bioskillz-codestart"
+repo_link = "https://github.com/abeeraumer/Bioskillz_Codestart_Python_Foundations_Bootcamp"
 
 
 # ############################################################
@@ -132,7 +132,16 @@ repo_link = ""          # e.g. "https://github.com/ali-raza/bioskillz-codestart"
 # List the file names you can see on your GitHub repo page.
 
 t1_files_in_repo = [
-    # "ali_raza_task_01.py",
+    "abeera_umer_task_01.py",
+    "abeera_umer_task_02.py",
+    "abeera_umer_task_03.py",
+    "abeera_umer_task_04.py",
+    "abeera_umer_task_05.py",
+    "abeera_umer_task_06.py",
+    "abeera_umer_task_07.py",
+    "abeera_umer_task_08.py",
+    "README.md",
+    ".gitignore",
 ]
 
 
@@ -147,7 +156,7 @@ t1_files_in_repo = [
 # Commit and push it, then check that GitHub shows it under
 # your files. Paste the FIRST line of your README here.
 
-t2_readme_title = ""
+t2_readme_title = "Bioskillz CodeStart - Python Foundations"
 
 
 # ------------------------------------------------------------
