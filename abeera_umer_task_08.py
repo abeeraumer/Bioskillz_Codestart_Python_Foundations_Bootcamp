@@ -168,7 +168,9 @@ t2_readme_title = "Bioskillz CodeStart - Python Foundations"
 # and paste the output between the triple quotes.
 
 t3_git_log = """
-
+1ccae34 (HEAD -> main) Update project history for Task 08
+508fe2e Update README with task list and link
+971aa6d (origin/main) Add tasks 01-08, README and .gitignore
 """
 
 
