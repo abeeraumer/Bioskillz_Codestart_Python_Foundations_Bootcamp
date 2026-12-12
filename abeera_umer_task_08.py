@@ -49,7 +49,7 @@
 #   C) git status
 #   D) git commit -m "Add task 08"
 
-ex1_order = ""          # e.g. "A, B, C, D"
+ex1_order = "C, B, D, A"          # e.g. "A, B, C, D"
 
 # Predict:
 # 1. What does git status say right after git init in a
@@ -59,10 +59,10 @@ ex1_order = ""          # e.g. "A, B, C, D"
 
 ex1_answer_1 = (
     "It says 'No commits yet' and lists both files under"
-    "'Untracked files', because Git sees them in folder but isn't tracking them yet."
+    "'Untracked files', because Git sees them in the folder but isn't tracking them yet."
 )
 ex1_answer_2 = (
-    "No. A commit only saves chamges locally on your computer;"
+    "No. A commit only saves changes locally on your computer;"
     "the changes are not on GitHub until you run git push."
 )
 ex1_answer_3 = (
@@ -140,8 +140,6 @@ t1_files_in_repo = [
     "abeera_umer_task_06.py",
     "abeera_umer_task_07.py",
     "abeera_umer_task_08.py",
-    "README.md",
-    ".gitignore",
 ]
 
 
@@ -168,9 +166,11 @@ t2_readme_title = "Bioskillz CodeStart - Python Foundations"
 # and paste the output between the triple quotes.
 
 t3_git_log = """
-1ccae34 (HEAD -> main) Update project history for Task 08
+7edcb81 (HEAD -> main, origin/main, origin/HEAD) Add clone test line to README
+4b66c5c Update .gitignore with pycache and venv
+1ccae34 Update project history for Task 08
 508fe2e Update README with task list and link
-971aa6d (origin/main) Add tasks 01-08, README and .gitignore
+971aa6d Add tasks 01-08, README and .gitignore
 """
 
 
@@ -183,7 +183,8 @@ t3_git_log = """
 # Commit and push it. Paste its contents here.
 
 t4_gitignore = """
-
+__pycache__/
+.venv/
 """
 
 
@@ -199,7 +200,12 @@ t4_gitignore = """
 # Write the exact commands you used, one per line.
 
 t5_commands = """
-
+git clone https://github.com/abeeraumer/Bioskillz_Codestart_Python_Foundations_Bootcamp.git
+cd Bioskillz_Codestart_Python_Foundations_Bootcamp
+Add-Content README.md "Clone test line"
+git add .
+git commit -m "Add clone test line to README"
+git push
 """
 
 
